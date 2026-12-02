@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Flock</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="bird" id="bird"></div>
+    <div><b>Flock<i>.</i></b><small id="sub">Crypto cult radar</small></div>
+  </header>
+  <section class="stats">
+    <div><span>Tickers</span><b id="tokens">–</b></div>
+    <div><span>Measured</span><b id="posts">–</b></div>
+    <div class="hot"><span>Forming</span><b id="forming">–</b></div>
+  </section>
+  <p class="health" id="health" hidden></p>
+  <h4>Most talked about on X</h4>
+  <ul id="top"></ul>
+  <button class="primary" id="open">Open the radar on X</button>
+  <div class="row">
+    <label class="tg"><input type="checkbox" id="live" /><i></i><span>Live scan</span></label>
+    <div class="seg" id="pace"><button data-p="calm">Calm</button><button data-p="normal">Normal</button><button data-p="fast">Fast</button></div>
+  </div>
+  <div class="row">
+    <label class="tg"><input type="checkbox" id="alerts" /><i></i><span>Alerts on X</span></label>
+    <small class="hint">shown next to the Flock button</small>
+  </div>
+  <div class="seg" id="kinds" title="Which alerts Flock shows next to its button on X"><button data-k="cult">Cult forming</button><button data-k="surge">Surge</button><button data-k="top">Top 3</button><button data-k="xtrend">X trend</button></div>
+  <ul id="alog"></ul>
+  <div class="row">
+    <label class="tg"><input type="checkbox" id="paused" /><i></i><span>Pause reading</span></label>
+    <button class="link" id="clear">Forget everything</button>
+  </div>
+  <p class="foot">Signals from X posts and public market data, not advice.</p>
+  <button class="plan" id="plan" hidden></button>
+  <script src="shared.js"></script>
+  <script src="syfer-pro.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
