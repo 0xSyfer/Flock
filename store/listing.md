@@ -31,7 +31,7 @@ Flock listens to X live and ranks the tickers people are talking about right now
 
 FREE: Live radar: top 10 tickers on X · $TICKER pills next to every name · Glass card with the 1D chart · 2 alerts a day.
 PRO ($12/month or $99 once): Every alert: cults forming, surges, X trends · Full radar, every ticker · 1H, 6H and 7D charts · Most shilled token per account · Scan X on demand and Fast pace.
-Want every Syfer app? The Syfer Suite unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
+Want every Syfer app? Fusion unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
 
 PRIVATE BY DESIGN
 • Free public data, no API keys

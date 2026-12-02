@@ -177,7 +177,7 @@ Everything stays in your browser (`chrome.storage.local`). Posts older than 7 da
 
 ## Free plan and Pro
 
-The Chrome Web Store version of Flock has a free plan with daily limits, and Flock Pro without them ([pricing](https://syfer.fun/flock/#pricing), or every Syfer app with the [Syfer Suite](https://syfer.fun/apps/#suite)).
+The Chrome Web Store version of Flock has a free plan with daily limits, and Flock Pro without them ([pricing](https://syfer.fun/flock/#pricing), or every Syfer app with the [Fusion](https://syfer.fun/apps/#fusion)).
 A build loaded unpacked from this repository has everything, with no Pro screens.
 
 This repository holds no key, password or secret. Pro keys are signed by Syfer Pay (Stripe checkout) and checked in the extension with a public key, so nothing private is needed to build or run it. `syfer-pro.js` is copied from `syfer-pay/client/` by `npm run configure`: change it there, not here.
